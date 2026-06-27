@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env
+.env.production
+backend/data/*.db
+backend/data/contract.json
+backend/uploads/qr/

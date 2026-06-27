@@ -1,0 +1,58 @@
+================================================================================
+                    CARESYNC - SYSTEM SETUP & RUN GUIDE
+================================================================================
+This guide is written for anyone setting up the CareSync Hospital Appointment 
+Scheduling & Traceability System from scratch on a clean computer.
+
+--------------------------------------------------------------------------------
+1. INSTALLING PREREQUISITES
+--------------------------------------------------------------------------------
+Before running the application, install Node.js:
+
+1. Download Node.js from the official site: https://nodejs.org/
+2. Select the LTS (Long Term Support) version (Version 20 or newer).
+3. Run the downloaded installer.
+4. IMPORTANT: During setup, make sure "Add to PATH" is checked.
+5. Finish installation and restart your computer.
+
+Optional backend configuration:
+1. Go to the CareSync project directory.
+2. Navigate to the "backend" folder: "CareSync/backend/"
+3. Open ".env" with Notepad (create it by duplicating ".env.example" if it is missing).
+4. Adjust PORT, FRONTEND_URL, or JWT_SECRET if needed.
+5. Save and close the file.
+
+--------------------------------------------------------------------------------
+2. RUNNING THE APPLICATION
+--------------------------------------------------------------------------------
+1. Open the root "CareSync" folder.
+2. Double-click the "start.bat" file (or run "powershell .\start.ps1").
+3. The script will automatically:
+   - Check if Node.js is installed.
+   - Automatically download and install all required node_modules for the root, backend, and frontend.
+   - Start the backend server on: http://localhost:3001
+   - Start the frontend server on: http://localhost:5201
+   - Automatically open http://localhost:5201 in your default web browser.
+
+NOTE: Do not close the command prompt windows that open up—they run the active servers. Close them when you want to stop the servers.
+
+--------------------------------------------------------------------------------
+3. SEEDED TEST ACCOUNTS
+--------------------------------------------------------------------------------
+Once the web app opens, you can sign in using these default testing accounts:
+
+* ADMINISTRATOR PROFILE:
+  - Username: admin
+  - Password: admin123
+  - Use: Manages doctors, departments, and views system logs/workload charts.
+
+* DOCTOR PROFILE:
+  - Username: doctor1
+  - Password: doctor123
+  - Use: Set availability slots, view appointments, and log clinical notes.
+
+* PATIENT PROFILE:
+  - Click "Register" on the homepage navbar.
+  - Create a new patient profile.
+  - Search doctors, select slots, book appointments, reschedule or cancel slots.
+================================================================================
